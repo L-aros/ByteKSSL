@@ -1,0 +1,210 @@
+{
+ "schema": 1,
+ "module": "byte_sscronet_kill",
+ "version": "5.1",
+ "updated": "2026-12-17",
+ "variants": {
+  "arm32_fanqie_changting": {
+   "sha256": "DCC08E77DD01E16D05057DA70418923BF1E271DBEADE3776AE093374DF6F601C",
+   "size": 3634700,
+   "path": "libs/arm32_fanqie_changting.so"
+  },
+  "arm32_hongguo": {
+   "sha256": "85BDF69A84915C169EB39522F93C5AC43924EE846E5B4CDB746E61F42097100D",
+   "size": 3672148,
+   "path": "libs/arm32_hongguo.so"
+  },
+  "arm32_jianying_xigua": {
+   "sha256": "EACC61D1D8CDBE59CA198D5E179E16C27EAEB67836360AEE6BFDC911B3D1D80B",
+   "size": 3456812,
+   "path": "libs/arm32_jianying_xigua.so"
+  },
+  "arm32_overseas_3226": {
+   "sha256": "B639C626F80E3FBC02E4E65809051F8A83A32CF0698C33F9BCB7C872A50D9CAD",
+   "size": 3457052,
+   "path": "libs/arm32_overseas_3226.so"
+  },
+  "arm32_qishui_2210": {
+   "sha256": "5D92115D8E04E46A506C48B3CF716ADA88D659354350FFF2D53DB065EEC3C202",
+   "size": 3614100,
+   "path": "libs/arm32_qishui_2210.so"
+  },
+  "arm32_xingtu_1650": {
+   "sha256": "F2216415539080225B567D22AEA048802314055A209D6FB10FEC6683DBE11015",
+   "size": 3648108,
+   "path": "libs/arm32_xingtu_1650.so"
+  },
+  "arm64_common_416": {
+   "sha256": "40FFF753483C0E0A2B89E3C48D56E040924D80DB4F339705EEFB9838D3523304",
+   "size": 5192864,
+   "path": "libs/arm64_common_416.so"
+  },
+  "arm64_doubao_1620": {
+   "sha256": "EE6672E5AF770D4997CF84347F8653EEA712147DC621A14B3D796DA9D5349020",
+   "size": 7153312,
+   "path": "libs/arm64_doubao_1620.so"
+  },
+  "arm64_fanqie_dongchedi": {
+   "sha256": "0A2F2BE513DC75481B5ED184317E5919D60F8C11F39C47FD7358AE3BF86023DD",
+   "size": 6252992,
+   "path": "libs/arm64_fanqie_dongchedi.so"
+  },
+  "arm64_overseas_3226": {
+   "sha256": "AC400B22DACC07403D29610E69069CD74BC2B6B53D9357E8B90ED290B0E2E1D4",
+   "size": 5886416,
+   "path": "libs/arm64_overseas_3226.so"
+  },
+  "arm64_suibian_414": {
+   "sha256": "E6C8EE2244F888D2090378992DA76F3B0036366074601B407386C26548233731",
+   "size": 5152312,
+   "path": "libs/arm64_suibian_414.so"
+  },
+  "arm64_toutiao_1950": {
+   "sha256": "4830AD33A3684092235B7F7C8CA72588875E25D89BB01E3C24EFC1680EFA5D4A",
+   "size": 4634952,
+   "path": "libs/arm64_toutiao_1950.so"
+  },
+  "arm64_xingtu_1650": {
+   "sha256": "FEF0DA3E59AC28FDE8D6E6311E7BAD53F35705F552724A1295B91E0AF779E23F",
+   "size": 5973416,
+   "path": "libs/arm64_xingtu_1650.so"
+  }
+ },
+ "apps": [
+  {
+   "pkg": "com.ss.android.ugc.aweme",
+   "name": "抖音",
+   "abis": {
+    "arm64": "arm64_common_416"
+   }
+  },
+  {
+   "pkg": "com.ss.android.ugc.aweme.lite",
+   "name": "抖音极速版",
+   "abis": {
+    "arm64": "arm64_common_416"
+   }
+  },
+  {
+   "pkg": "com.ss.android.ugc.live",
+   "name": "抖音火山版",
+   "abis": {
+    "arm64": "arm64_common_416"
+   }
+  },
+  {
+   "pkg": "com.ss.android.yumme.video",
+   "name": "抖音精选",
+   "abis": {
+    "arm64": "arm64_common_416"
+   }
+  },
+  {
+   "pkg": "com.ss.android.ugc.aweme.hubble",
+   "name": "AI抖音",
+   "abis": {
+    "arm64": "arm64_common_416"
+   }
+  },
+  {
+   "pkg": "com.ss.android.spark",
+   "name": "随变",
+   "abis": {
+    "arm64": "arm64_suibian_414"
+   }
+  },
+  {
+   "pkg": "my.maya.android",
+   "name": "多闪",
+   "abis": {
+    "arm64": "arm64_suibian_414"
+   }
+  },
+  {
+   "pkg": "com.ss.android.ugc.aweme.mobile",
+   "name": "抖音海外版 (32.2.6)",
+   "abis": {
+    "arm64": "arm64_overseas_3226",
+    "arm32": "arm32_overseas_3226"
+   }
+  },
+  {
+   "pkg": "com.ss.android.article.news",
+   "name": "今日头条",
+   "abis": {
+    "arm64": "arm64_toutiao_1950"
+   }
+  },
+  {
+   "pkg": "com.ss.android.article.lite",
+   "name": "头条搜索极速版",
+   "abis": {
+    "arm64": "arm64_toutiao_1950"
+   }
+  },
+  {
+   "pkg": "com.ss.android.article.video",
+   "name": "西瓜视频",
+   "abis": {
+    "arm32": "arm32_jianying_xigua"
+   }
+  },
+  {
+   "pkg": "com.dragon.read",
+   "name": "番茄免费小说",
+   "abis": {
+    "arm64": "arm64_fanqie_dongchedi"
+   }
+  },
+  {
+   "pkg": "com.xs.fm",
+   "name": "番茄畅听",
+   "abis": {
+    "arm32": "arm32_fanqie_changting"
+   }
+  },
+  {
+   "pkg": "com.phoenix.read",
+   "name": "红果免费短剧",
+   "abis": {
+    "arm32": "arm32_hongguo"
+   }
+  },
+  {
+   "pkg": "com.lemon.lv",
+   "name": "剪映",
+   "abis": {
+    "arm32": "arm32_jianying_xigua"
+   }
+  },
+  {
+   "pkg": "com.xt.retouch",
+   "name": "醒图",
+   "abis": {
+    "arm64": "arm64_xingtu_1650",
+    "arm32": "arm32_xingtu_1650"
+   }
+  },
+  {
+   "pkg": "com.luna.music",
+   "name": "汽水音乐",
+   "abis": {
+    "arm32": "arm32_qishui_2210"
+   }
+  },
+  {
+   "pkg": "com.larus.nova",
+   "name": "豆包",
+   "abis": {
+    "arm64": "arm64_doubao_1620"
+   }
+  },
+  {
+   "pkg": "com.ss.android.auto",
+   "name": "懂车帝",
+   "abis": {
+    "arm64": "arm64_fanqie_dongchedi"
+   }
+  }
+ ]
+}
